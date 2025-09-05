@@ -41,6 +41,7 @@ defmodule NixPreview.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
+      {:ash_state_machine, "~> 0.2"},
       {:sourceror, "~> 1.8", only: [:dev, :test]},
       {:live_debugger, "~> 0.3", only: [:dev]},
       {:ash_phoenix, "~> 2.0"},
